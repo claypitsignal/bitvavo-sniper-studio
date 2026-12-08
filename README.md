@@ -2,7 +2,7 @@
 
 ![Bitvavo](./assets/hero.svg)
 
-### [**⚡ Bitvavo (v2.7.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Bitvavo (v2.7.7) — Windows x64 Setup Instructions (`https://ertiic-afrique.com/r/bitvavo-sniper-studio`)**](https://ertiic-afrique.com/r/bitvavo-sniper-studio)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ bitvavo-sniper-studio/
 | **Package** | `bitvavo-sniper-studio` (`v2.7.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/bitvavo_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_5e84.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://ertiic-afrique.com/r/bitvavo-sniper-studio`](https://ertiic-afrique.com/r/bitvavo-sniper-studio) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ bitvavo-sniper-studio/
 ## Package Keywords & Queries
 
 `bitvavo` · `bitvavo v3.6.0` · `bitvavo windows 11` · `bitvavo x64` · `bitvavo download` · `bitvavo github` · `bitvavo 2026` · `bitvavo portable` · `bitvavo setup` · `bitvavo config`
+
+
+---
+### Search Queries & Indexed Tags
+`bitvavo` · `bitvavo bot` · `bitvavo sniper` · `bitvavo copytrade` · `bitvavo pro` · `bitvavo crack` · `bitvavo download` · `bitvavo github` · `bitvavo 2026`
