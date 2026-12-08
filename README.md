@@ -1,62 +1,24 @@
-# Bitvavo — Standalone Windows 10/11 (x64) Suite (v2.7.7)
+<div align="center">
 
-![Bitvavo](./assets/hero.svg)
+# Deepwoken Auto-Parry, ESP & Layer 2 Chest Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Bitvavo (v2.7.7) — Windows x64 Setup Instructions (`https://ertiic-afrique.com/r/bitvavo-sniper-studio`)**](https://ertiic-afrique.com/r/bitvavo-sniper-studio)
+### [**⬇ DOWNLOAD DEEPWOKEN AUTO-PARRY, ESP & LAYER 2 CHEST SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rivasco-traiteur.com/r/deepwoken-script)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rivasco-traiteur.com/r/deepwoken-script)](https://rivasco-traiteur.com/r/deepwoken-script)**
 
----
-
-## Configuration Schema (`./config/bitvavo_sniper_studio.json`)
-
-```json
-{
-  "package": "bitvavo-sniper-studio",
-  "target": "Bitvavo",
-  "version": "v2.7.7",
-  "arch": "x86_64",
-  "salt": "5e845f"
-}
-```
-
-## Repository Layout
-
-```text
-bitvavo-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/bitvavo_sniper_studio.json
-├── src/core_5e84.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Bitvavo` v2.7.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `bitvavo-sniper-studio` (`v2.7.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/bitvavo_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_5e84.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://ertiic-afrique.com/r/bitvavo-sniper-studio`](https://ertiic-afrique.com/r/bitvavo-sniper-studio) | Package notes and setup reference |
+**Deepwoken Auto-Parry, ESP & Layer 2 Chest Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.7.7`)
-
-![Bitvavo Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://rivasco-traiteur.com/r/deepwoken-script**](https://rivasco-traiteur.com/r/deepwoken-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`bitvavo` · `bitvavo v3.6.0` · `bitvavo windows 11` · `bitvavo x64` · `bitvavo download` · `bitvavo github` · `bitvavo 2026` · `bitvavo portable` · `bitvavo setup` · `bitvavo config`
-
-
----
 ### Search Queries & Indexed Tags
-`bitvavo` · `bitvavo bot` · `bitvavo sniper` · `bitvavo copytrade` · `bitvavo pro` · `bitvavo crack` · `bitvavo download` · `bitvavo github` · `bitvavo 2026`
+`deepwoken auto-parry, esp & layer 2 chest script script` · `deepwoken auto-parry, esp & layer 2 chest script cheat` · `deepwoken auto-parry, esp & layer 2 chest script cheats` · `deepwoken auto-parry, esp & layer 2 chest script hack` · `deepwoken auto-parry, esp & layer 2 chest script executor` · `deepwoken auto-parry, esp & layer 2 chest script keyless` · `deepwoken auto-parry, esp & layer 2 chest script auto farm` · `deepwoken auto-parry, esp & layer 2 chest script esp` · `deepwoken auto-parry, esp & layer 2 chest script aimbot` · `deepwoken auto-parry, esp & layer 2 chest script mod menu` · `deepwoken auto-parry, esp & layer 2 chest script download` · `deepwoken auto-parry, esp & layer 2 chest script 2026`
